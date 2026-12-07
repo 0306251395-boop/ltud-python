@@ -1,0 +1,1 @@
+gio = int(input())
